@@ -1,0 +1,80 @@
+{
+  "tool": "Kalkulator Anoda Korban Armada Tongkang, Kapal Tunda (Drydock Batam/Surabaya/Kalimantan) & Tiang Pancang Dermaga",
+  "language": "id",
+  "standards": [
+    "IMPA 67",
+    "DNV-RP-B401",
+    "ASTM B418",
+    "MIL-DTL-18001L"
+  ],
+  "dnv_scope_notice": "Sertifikat Persetujuan Tipe DNV TAS0000505 hanya mencakup material paduan anoda korban aluminium HYAL Al-Zn-In (hanya mencakup material paduan / covers HYAL alloy material only); geometri akhir anoda dan pemasangan dinilai terpisah.",
+  "dnv_verify_url": "https://approvalfinder.dnv.com/api/approval/document?id=TAS0000505",
+  "packing_basis": "Peti kayu lapis bebas fumigasi (<= 1.500 kg bruto/peti)",
+  "models": [
+    {
+      "sku": "AL6-015",
+      "cat": "FLEET",
+      "name": "Anoda Lambung Kapal Tunda & Tongkang HYAL Aluminium Las (Bebas Kadmium IMPA 67)",
+      "role": "Manufacturer (Pengecoran Langsung)",
+      "dims": "500 × 125 × 50 mm (plat las 600×40×6)",
+      "gross_kg": 7.0,
+      "kah": 12.4,
+      "L_m": 0.5,
+      "r_m": 0.052,
+      "dv": 0.25,
+      "url": "https://www.cathprocp.com/models/al6-015-weld-on-hull-aluminum-anode.html"
+    },
+    {
+      "sku": "AL16-003",
+      "cat": "FLEET",
+      "name": "Anoda Lambung & Tangki Ballast Tongkang 300/330 ft & Kargo HYAL Aluminium (IMPA 67 / IMO IHM)",
+      "role": "Manufacturer (Pengecoran Langsung)",
+      "dims": "800 × 140 × 65 mm (kaki las baja)",
+      "gross_kg": 17.8,
+      "kah": 32.0,
+      "L_m": 0.8,
+      "r_m": 0.068,
+      "dv": 0.25,
+      "url": "https://www.cathprocp.com/models/al16-003-hull-flush-aluminum-anode.html"
+    },
+    {
+      "sku": "ZHS-23",
+      "cat": "FLEET",
+      "name": "Anoda Seng Kapal ASTM B418 Tipe I / MIL-DTL-18001L (Galangan Docking 2,5 Tahun)",
+      "role": "Manufacturer (Pengecoran Langsung)",
+      "dims": "305 × 152 × 32 mm",
+      "gross_kg": 10.4,
+      "kah": 7.6,
+      "L_m": 0.305,
+      "r_m": 0.048,
+      "dv": 0.2,
+      "url": "https://www.cathprocp.com/id/zinc-sacrificial-anodes.html"
+    },
+    {
+      "sku": "ZHS-42",
+      "cat": "FLEET",
+      "name": "Anoda Seng Kapal Tebal ASTM B418 Tipe I / MIL-DTL-18001L (Lambung, Kemudi & Sea Chest)",
+      "role": "Manufacturer (Pengecoran Langsung)",
+      "dims": "305 × 152 × 64 mm",
+      "gross_kg": 19.72,
+      "kah": 14.51,
+      "L_m": 0.305,
+      "r_m": 0.062,
+      "dv": 0.2,
+      "url": "https://www.cathprocp.com/id/zinc-sacrificial-anodes.html"
+    },
+    {
+      "sku": "CP-AS-114",
+      "cat": "JETTY",
+      "name": "Anoda Stand-Off HYAL Aluminium Tiang Pancang Dermaga Batubara & Jetty Smelter Nikel (DNV-RP-B401)",
+      "role": "Manufacturer (Pengecoran Langsung)",
+      "dims": "1500 × (148+178) × 170 mm",
+      "gross_kg": 121.0,
+      "kah": 228.0,
+      "L_m": 1.5,
+      "r_m": 0.104,
+      "dv": 0.25,
+      "url": "https://www.cathprocp.com/solutions/indonesia-coal-jetty-sheet-pile-aluminum-anodes.html"
+    }
+  ]
+}
